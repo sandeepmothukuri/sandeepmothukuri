@@ -574,15 +574,15 @@ Auto-refreshed daily by GitHub Actions. CVE feed from NIST NVD; threat headlines
 
 | CVE ID | Affected Vendor & Product | Date Added | ATT&CK Tactic & Technique | Ransomware Use |
 |:---|:---|:---:|:---|:---:|
-| [`CVE-2026-87887`](https://nvd.nist.gov/vuln/detail/CVE-2026-87887) | **Acronis** Acronis Backup | `2026-12-03` | `T1556` Modify Authentication Process | Monitored |
-| [`CVE-2026-125160`](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) | **TYPO3** TYPO3 CMS | `2026-11-30` | `T1556` Modify Authentication Process | Monitored |
-| [`CVE-2026-61500`](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) | **Rejetto** HTTP File Server (HFS) | `2026-11-30` | `T1190` Exploit Public-Facing Application | Monitored |
+| [`CVE-2026-139934`](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) | **Microsoft** Azure API Management (APIM) | `2026-12-04` | `T1556` Modify Authentication Process | Monitored |
+| [`CVE-2026-80325`](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) | **Ping Identity** PingIDM | `2026-12-04` | `T1190` Exploit Public-Facing Application | Monitored |
+| [`CVE-2026-80326`](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) | **Ping Identity** PingIDM | `2026-12-04` | `T1556` Modify Authentication Process | Monitored |
 
-> **⚠️ Primary Threat Focus ([`CVE-2026-87887`](https://nvd.nist.gov/vuln/detail/CVE-2026-87887))**: **Acronis Acronis Backup Incorrect Authorization Vulnerability** — Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.
+> **⚠️ Primary Threat Focus ([`CVE-2026-139934`](https://nvd.nist.gov/vuln/detail/CVE-2026-139934))**: **Microsoft Azure API Management Incorrect Authorization Vulnerability** — Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.
 > 
 > 🎯 **SOC Action Required**: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
 
-_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-04 18:42 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
+_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-05 18:36 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
 <!-- CVE-OF-THE-WEEK-END -->
 
 <!-- THREAT-HUNT-SPOTLIGHT START -->
