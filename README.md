@@ -623,21 +623,21 @@ index=citrix_netscaler sourcetype="citrix:netscaler:web"
 <!-- SECURITY-NEWS-START -->
 ### 📰 Threat Headlines
 
-_Last refresh: 2026-12-06 17:37 UTC_
+_Last refresh: 2026-12-07 22:25 UTC_
 
 **The Hacker News**
 
-- [OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
-- [FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)
-- [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
-- [The State of Cybersecurity in the Age of AI](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
+- [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
+- [⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html)
+- [The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It](https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html)
+- [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
 
 **BleepingComputer**
 
-- [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)
-- [Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
-- [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
-- [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)
+- [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/)
+- [LG Energy Solution cyberattack disrupts global production](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/)
+- [HashiCorp GitHub breach exposes keys used to publish software](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/)
+- [Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem](https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/)
 
 **Krebs on Security**
 
