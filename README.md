@@ -574,15 +574,15 @@ Auto-refreshed daily by GitHub Actions. CVE feed from NIST NVD; threat headlines
 
 | CVE ID | Affected Vendor & Product | Date Added | ATT&CK Tactic & Technique | Ransomware Use |
 |:---|:---|:---:|:---|:---:|
-| [`CVE-2026-142119`](https://nvd.nist.gov/vuln/detail/CVE-2026-142119) | **ONLYOFFICE** Workspace | `2026-12-15` | `T1556` Modify Authentication Process | Monitored |
-| [`CVE-2026-123903`](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | **Broadcom** VMware vCenter Server | `2026-12-15` | `T1190` Exploit Public-Facing Application | Monitored |
-| [`CVE-2026-140097`](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) | **Vite** Vite | `2026-12-11` | `T1556` Modify Authentication Process | Monitored |
+| [`CVE-2022-32793`](https://nvd.nist.gov/vuln/detail/CVE-2022-32793) | **Apple** Multiple Products | `2026-12-16` | `T1203` Exploitation for Client Execution | Monitored |
+| [`CVE-2022-26771`](https://nvd.nist.gov/vuln/detail/CVE-2022-26771) | **Apple** Multiple Products | `2026-12-16` | `T1203` Exploitation for Client Execution | Monitored |
+| [`CVE-2024-3157`](https://nvd.nist.gov/vuln/detail/CVE-2024-3157) | **Google** Chromium | `2026-12-16` | `T1203` Exploitation for Client Execution | Monitored |
 
-> **⚠️ Primary Threat Focus ([`CVE-2026-142119`](https://nvd.nist.gov/vuln/detail/CVE-2026-142119))**: **ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability** — ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.
+> **⚠️ Primary Threat Focus ([`CVE-2022-32793`](https://nvd.nist.gov/vuln/detail/CVE-2022-32793))**: **Apple Multiple Products Out-of-Bounds Write Vulnerability** — Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.
 > 
 > 🎯 **SOC Action Required**: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
 
-_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-16 04:38 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
+_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-16 19:45 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
 <!-- CVE-OF-THE-WEEK-END -->
 
 <!-- THREAT-HUNT-SPOTLIGHT START -->
