@@ -574,15 +574,15 @@ Auto-refreshed daily by GitHub Actions. CVE feed from NIST NVD; threat headlines
 
 | CVE ID | Affected Vendor & Product | Date Added | ATT&CK Tactic & Technique | Ransomware Use |
 |:---|:---|:---:|:---|:---:|
-| [`CVE-2022-32793`](https://nvd.nist.gov/vuln/detail/CVE-2022-32793) | **Apple** Multiple Products | `2026-12-16` | `T1203` Exploitation for Client Execution | Monitored |
-| [`CVE-2022-26771`](https://nvd.nist.gov/vuln/detail/CVE-2022-26771) | **Apple** Multiple Products | `2026-12-16` | `T1203` Exploitation for Client Execution | Monitored |
-| [`CVE-2024-3157`](https://nvd.nist.gov/vuln/detail/CVE-2024-3157) | **Google** Chromium | `2026-12-16` | `T1203` Exploitation for Client Execution | Monitored |
+| [`CVE-2026-151754`](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | **Barracuda Networks** Email Security Gateway (ESG) | `2026-12-17` | `T1190` Exploit Public-Facing Application | Monitored |
+| [`CVE-2026-154269`](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | **Drupal** Core | `2026-12-17` | `T1190` Exploit Public-Facing Application | Monitored |
+| [`CVE-2026-133146`](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | **Ping Identity** PingAM | `2026-12-17` | `T1190` Exploit Public-Facing Application | Monitored |
 
-> **⚠️ Primary Threat Focus ([`CVE-2022-32793`](https://nvd.nist.gov/vuln/detail/CVE-2022-32793))**: **Apple Multiple Products Out-of-Bounds Write Vulnerability** — Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.
+> **⚠️ Primary Threat Focus ([`CVE-2026-151754`](https://nvd.nist.gov/vuln/detail/CVE-2026-151754))**: **Barracuda Email Security Gateway OS Command Injection Vulnerability** — Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.
 > 
 > 🎯 **SOC Action Required**: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
 
-_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-17 16:16 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
+_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-18 16:02 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
 <!-- CVE-OF-THE-WEEK-END -->
 
 <!-- THREAT-HUNT-SPOTLIGHT START -->
