@@ -578,11 +578,11 @@ Auto-refreshed daily by GitHub Actions. CVE feed from NIST NVD; threat headlines
 | [`CVE-2026-152079`](https://nvd.nist.gov/vuln/detail/CVE-2026-152079) | **Acronis** Acronis Backup | `2026-12-18` | `T1190` Exploit Public-Facing Application | Monitored |
 | [`CVE-2026-146888`](https://nvd.nist.gov/vuln/detail/CVE-2026-146888) | **Mitel** MiCollab | `2026-12-18` | `T1190` Exploit Public-Facing Application | Monitored |
 
-> **⚠️ Primary Threat Focus ([`CVE-2026-152070`](https://nvd.nist.gov/vuln/detail/CVE-2026-152070))**: **Acronis Backup Improper Authorization Vulnerability** — Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.
+> **⚠️ Primary Threat Focus ([`CVE-2026-152070`](https://nvd.nist.gov/vuln/detail/CVE-2026-152070))**: **Acronis Backup Improper Authorization Vulnerability** — Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.
 > 
 > 🎯 **SOC Action Required**: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
 
-_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-21 19:39 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
+_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-22 17:22 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
 <!-- CVE-OF-THE-WEEK-END -->
 
 <!-- THREAT-HUNT-SPOTLIGHT START -->
