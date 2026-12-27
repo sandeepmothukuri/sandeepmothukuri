@@ -1119,6 +1119,11 @@
       "date": "2026-12-26",
       "total": 551,
       "daily": 4
+    },
+    {
+      "date": "2026-12-27",
+      "total": 552,
+      "daily": 1
     }
   ],
   "repos": {
@@ -3279,6 +3284,16 @@
         "unique": 4,
         "clones": 4,
         "unique_cloners": 4,
+        "stars": 19,
+        "forks": 5,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 19,
         "forks": 5,
         "release_downloads": 0
@@ -5444,6 +5459,16 @@
         "stars": 8,
         "forks": 2,
         "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 8,
+        "forks": 2,
+        "release_downloads": 0
       }
     ],
     "SOC-Detection-and-Threat-Hunting-Lab": [
@@ -7603,6 +7628,16 @@
         "unique": 1,
         "clones": 2,
         "unique_cloners": 2,
+        "stars": 3,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 3,
         "forks": 0,
         "release_downloads": 0
@@ -9768,6 +9803,16 @@
         "stars": 7,
         "forks": 0,
         "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 7,
+        "forks": 0,
+        "release_downloads": 0
       }
     ],
     "Autonomous-SOC-Lab": [
@@ -11930,6 +11975,16 @@
         "stars": 5,
         "forks": 1,
         "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 5,
+        "forks": 1,
+        "release_downloads": 0
       }
     ],
     "PromptSentinel": [
@@ -13462,6 +13517,16 @@
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
       }
     ],
     "PromptShield": [
@@ -14561,6 +14626,16 @@
         "unique": 0,
         "clones": 1,
         "unique_cloners": 1,
+        "stars": 1,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 1,
         "forks": 0,
         "release_downloads": 0
@@ -15666,6 +15741,16 @@
         "stars": 1,
         "forks": 0,
         "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 1,
+        "forks": 0,
+        "release_downloads": 0
       }
     ],
     "AI-SOC-Decision-Engine": [
@@ -16685,6 +16770,16 @@
         "unique": 0,
         "clones": 19,
         "unique_cloners": 3,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -17710,6 +17805,16 @@
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
       }
     ],
     "awesome-lists": [
@@ -18725,6 +18830,16 @@
       },
       {
         "date": "2026-12-26",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -19818,6 +19933,16 @@
         "stars": 7,
         "forks": 2,
         "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 7,
+        "forks": 2,
+        "release_downloads": 0
       }
     ],
     "SOC-CyberDeck": [
@@ -20833,6 +20958,16 @@
       },
       {
         "date": "2026-12-26",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
         "views": 0,
         "unique": 0,
         "clones": 0,
