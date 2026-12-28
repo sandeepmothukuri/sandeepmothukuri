@@ -10,6 +10,7 @@ import concurrent.futures
 import io
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -52,9 +53,8 @@ def extract_urls(text: str) -> list[str]:
     return sorted(cleaned)
 
 
-def check_url(url: str) -> tuple[str, bool, int | str, str]:
+def _check_once(url: str) -> tuple[str, bool, int | str, str]:
     """Check a single URL. Returns (url, is_ok, status_code_or_err, note)."""
-    import time
 
     is_bot_protected = any(domain in url for domain in BOT_PROTECTED_DOMAINS)
 
@@ -113,6 +113,17 @@ def check_url(url: str) -> tuple[str, bool, int | str, str]:
         return url, False, "TIMEOUT/ERR", str(e)
 
 
+def check_url(url: str) -> tuple[str, bool, int | str, str]:
+    """Retry temporary network failures, retaining the final failure for CI."""
+    for delay in (0, 1, 3):
+        if delay:
+            time.sleep(delay)
+        result = _check_once(url)
+        if result[1] or result[2] not in (408, 500, 502, 503, 504, "DNS/CONN", "TIMEOUT/ERR", "ERR"):
+            break
+    return result
+
+
 def main() -> int:
     if not README.exists():
         print(f"ERROR: {README} not found", file=sys.stderr)
@@ -143,7 +154,7 @@ def main() -> int:
                 print(f"  ✗ [{str(code):4s}] {url} -> {note}")
 
     print("------------------------------------------------------------")
-    print(f"Results: {len(passed)} Valid / Reachable · {len(failed)} Broken")
+    print(f"Results: {len(passed)} Passed or restricted · {len(failed)} Broken")
     print("============================================================")
 
     if failed:
@@ -152,7 +163,7 @@ def main() -> int:
             print(f"  - {url} (Status: {code}, Detail: {note})")
         return 1
 
-    print("✓ All hyperlinks in README.md are 100% healthy and verified!")
+    print("✓ No broken links detected. Restricted or throttled responses remain unverified.")
     return 0
 
 
