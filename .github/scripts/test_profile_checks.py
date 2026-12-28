@@ -38,6 +38,24 @@ class ProfileChecks(unittest.TestCase):
         self.assertNotIn("expired", top)
         self.assertIn("Total lab views: 11 / 30d", metrics["render_aggregate_block"](hist))
 
+    def test_snapshot_preserves_daily_dates_and_historical_stars(self):
+        update = runpy.run_path(str(scripts / "snapshot-metrics.py"))["update_repos"]
+        history = {"repos": {"lab": [
+            {"date": "2026-10-10", "stars": 3, "clones": 7},
+            {"date": "2026-10-11", "clones": 4, "release_downloads": 2},
+            {"date": "2026-10-12", "views": 90},
+        ]}}
+        responses = [
+            b'{"views":[{"timestamp":"2026-10-10T00:00:00Z","count":9,"uniques":6}]}',
+            OSError(), b'{"stargazers_count":5,"forks_count":1}', OSError(),
+        ]
+        with patch("subprocess.check_output", side_effect=responses):
+            update(history, ["lab"], "2026-10-11")
+        earlier, today = history["repos"]["lab"]
+        self.assertEqual((earlier["stars"], earlier["views"], earlier["clones"]), (3, 9, 7))
+        self.assertNotIn("views", today)
+        self.assertEqual((today["stars"], today["clones"], today["release_downloads"]), (5, 4, 2))
+
     def check_responses(self, statuses, expected_calls):
         check = links["check_url"]
         results = [("https://example.com", code == 200, code, "") for code in statuses]

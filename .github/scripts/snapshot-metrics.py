@@ -75,7 +75,7 @@ def update_profile_views(hist: dict, today_str: str) -> None:
         print(f"profile_views: appended date={today_str} total={total} daily={daily}")
 
 
-def update_repos(hist: dict, repos: list[str], today_str: str, yesterday_str: str) -> None:
+def update_repos(hist: dict, repos: list[str], today_str: str) -> None:
     repos_dict = hist.setdefault("repos", {})
 
     for repo in repos:
@@ -123,97 +123,50 @@ def update_repos(hist: dict, repos: list[str], today_str: str, yesterday_str: st
                 for a in r.get("assets", [])
             )
         except Exception:
-            release_downloads = 0
+            release_downloads = None
 
-        stars = int(meta.get("stargazers_count", 0))
-        forks = int(meta.get("forks_count", 0))
+        # Traffic timestamps refer to the observation day in UTC. Never
+        # copy a partial day into tomorrow or rewrite past popularity counts.
+        row_map = {r["date"]: r for r in repos_dict.get(repo, [])
+                   if isinstance(r, dict) and "date" in r and r["date"] <= today_str}
+        today = row_map.setdefault(today_str, {"date": today_str})
+        for response, field, unique_field in (
+            (v_json, "views", "unique"), (c_json, "clones", "unique_cloners")
+        ):
+            for item in response.get(field, []):
+                day = item["timestamp"][:10]
+                try:
+                    datetime.date.fromisoformat(day)
+                except ValueError:
+                    continue
+                if day > today_str:
+                    continue
+                row = row_map.setdefault(day, {"date": day})
+                row[field] = int(item["count"])
+                row[unique_field] = int(item["uniques"])
 
-        views_by_date = {item["timestamp"][:10]: item for item in v_json.get("views", [])}
-        clones_by_date = {item["timestamp"][:10]: item for item in c_json.get("clones", [])}
-        api_dates = sorted(list(set(views_by_date.keys()) | set(clones_by_date.keys())))
-
-        existing_rows = repos_dict.get(repo, [])
-        row_map = {r["date"]: r for r in existing_rows if isinstance(r, dict) and "date" in r}
-
-        # Map API dates (D) to snapshot dates (D + 1 day)
-        for api_d in api_dates:
-            try:
-                snap_d = (datetime.date.fromisoformat(api_d) + datetime.timedelta(days=1)).isoformat()
-            except ValueError:
-                continue
-
-            v_item = views_by_date.get(api_d, {})
-            c_item = clones_by_date.get(api_d, {})
-            v_cnt = int(v_item.get("count", 0))
-            v_u = int(v_item.get("uniques", 0))
-            c_cnt = int(c_item.get("count", 0))
-            c_u = int(c_item.get("uniques", 0))
-
-            if snap_d in row_map:
-                row_map[snap_d]["views"] = v_cnt
-                row_map[snap_d]["unique"] = v_u
-                row_map[snap_d]["clones"] = c_cnt
-                row_map[snap_d]["unique_cloners"] = c_u
-                row_map[snap_d]["stars"] = stars
-                row_map[snap_d]["forks"] = forks
-                row_map[snap_d]["release_downloads"] = release_downloads
-            else:
-                row_map[snap_d] = {
-                    "date": snap_d,
-                    "views": v_cnt,
-                    "unique": v_u,
-                    "clones": c_cnt,
-                    "unique_cloners": c_u,
-                    "stars": stars,
-                    "forks": forks,
-                    "release_downloads": release_downloads,
-                }
-
-        # Ensure today is updated
-        latest_views = views_by_date.get(yesterday_str, {}).get("count", 0)
-        latest_clones = clones_by_date.get(yesterday_str, {}).get("count", 0)
-        latest_vu = views_by_date.get(yesterday_str, {}).get("uniques", 0)
-        latest_cu = clones_by_date.get(yesterday_str, {}).get("uniques", 0)
-
-        # If today has actual traffic in the API, use today's traffic
-        if today_str in views_by_date or today_str in clones_by_date:
-            today_v = views_by_date.get(today_str, {}).get("count", 0)
-            today_vu = views_by_date.get(today_str, {}).get("uniques", 0)
-            today_c = clones_by_date.get(today_str, {}).get("count", 0)
-            today_cu = clones_by_date.get(today_str, {}).get("uniques", 0)
-        else:
-            today_v = latest_views
-            today_vu = latest_vu
-            today_c = latest_clones
-            today_cu = latest_cu
-
-        row_map[today_str] = {
-            "date": today_str,
-            "views": today_v,
-            "unique": today_vu,
-            "clones": today_c,
-            "unique_cloners": today_cu,
-            "stars": stars,
-            "forks": forks,
-            "release_downloads": release_downloads,
-        }
+        if "stargazers_count" in meta:
+            today["stars"] = int(meta["stargazers_count"])
+        if "forks_count" in meta:
+            today["forks"] = int(meta["forks_count"])
+        if release_downloads is not None:
+            today["release_downloads"] = release_downloads
 
         # Sort all rows by date
         repos_dict[repo] = [row_map[k] for k in sorted(row_map.keys())]
-        print(f"{repo}: updated (views={today_v}, clones={today_c}, stars={stars}, forks={forks})")
+        print(f"{repo}: refreshed daily snapshot for {today_str}")
 
 
 def main() -> None:
     today_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
-    yesterday_str = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=1)).strftime("%Y-%m-%d")
 
     HIST_PATH.parent.mkdir(parents=True, exist_ok=True)
     if HIST_PATH.exists():
         try:
             with open(HIST_PATH, "r", encoding="utf-8") as f:
                 hist = json.load(f)
-        except Exception:
-            hist = {"profile_views": [], "repos": {}}
+        except (OSError, ValueError) as exc:
+            raise RuntimeError("Unable to load existing metrics history") from exc
     else:
         hist = {"profile_views": [], "repos": {}}
 
@@ -221,7 +174,7 @@ def main() -> None:
     print(f"Discovered {len(repos)} public repositories for {OWNER}.")
 
     update_profile_views(hist, today_str)
-    update_repos(hist, repos, today_str, yesterday_str)
+    update_repos(hist, repos, today_str)
 
     with open(HIST_PATH, "w", encoding="utf-8") as f:
         json.dump(hist, f, indent=2)
