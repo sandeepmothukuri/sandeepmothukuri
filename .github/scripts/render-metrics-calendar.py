@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Calendar-accurate profile metrics renderer with verified traffic baselines.
+"""Calendar-accurate profile metrics renderer.
 
 Also patches the legacy renderer's leaderboard so the profile's Top repositories
 section is recalculated every day from the actual 30-day traffic window.
@@ -8,13 +8,11 @@ from __future__ import annotations
 
 import datetime
 import importlib.util
-import json
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 TARGET = ROOT / ".github" / "scripts" / "render-metrics.py"
-BASELINE = ROOT / "metrics" / "traffic-baseline.json"
 
 spec = importlib.util.spec_from_file_location("legacy_renderer", TARGET)
 renderer = importlib.util.module_from_spec(spec)
@@ -37,31 +35,9 @@ def calendar_window(rows: list[dict], days: int = 30) -> list[dict]:
     ]
 
 
-def load_baselines() -> dict:
-    if not BASELINE.exists():
-        return {}
-    try:
-        return json.loads(BASELINE.read_text(encoding="utf-8"))
-    except Exception:
-        return {}
-
-
-def repo_traffic_30d(repo: str, rows: list[dict], baseline_data: dict) -> tuple[int, int]:
-    """Return calendar-accurate 30d views/clones, including verified baselines."""
+def repo_traffic_30d(rows: list[dict]) -> tuple[int, int]:
+    """Sum daily observations only. Historical aggregates cannot roll off by day."""
     window = calendar_window(rows, 30)
-    baseline = baseline_data.get("repos", {}).get(repo, {})
-    baseline_end = str(baseline_data.get("window_end", ""))[:10]
-
-    if baseline and baseline_end:
-        views = int(baseline.get("views", 0) or 0)
-        clones = int(baseline.get("clones", 0) or 0)
-        for row in window:
-            d = str(row.get("date", ""))[:10]
-            if d and d > baseline_end:
-                views += int(row.get("views", 0) or 0)
-                clones += int(row.get("clones", 0) or 0)
-        return views, clones
-
     return (
         sum(int(row.get("views", 0) or 0) for row in window),
         sum(int(row.get("clones", 0) or 0) for row in window),
@@ -69,40 +45,20 @@ def repo_traffic_30d(repo: str, rows: list[dict], baseline_data: dict) -> tuple[
 
 
 def render_repo_block(repo: str, rows: list[dict]) -> str:
-    baseline_data = load_baselines()
-    baseline = baseline_data.get("repos", {}).get(repo, {})
-    baseline_end = str(baseline_data.get("window_end", ""))[:10]
-
     window = calendar_window(rows, 30)
     today_row = window[-1] if window else {}
     available = [r for r in window if r]
     latest = available[-1] if available else {}
 
     views_today = int(today_row.get("views", 0) or 0)
-    if views_today == 0 and latest:
-        views_today = int(latest.get("views", 0) or 0)
-
     clones_today = int(today_row.get("clones", 0) or 0)
-    if clones_today == 0 and latest:
-        clones_today = int(latest.get("clones", 0) or 0)
-
-    if baseline and baseline_end:
-        views_30d = int(baseline.get("views", 0) or 0)
-        clones_30d = int(baseline.get("clones", 0) or 0)
-        for row in window:
-            d = str(row.get("date", ""))[:10]
-            if d and d > baseline_end:
-                views_30d += int(row.get("views", 0) or 0)
-                clones_30d += int(row.get("clones", 0) or 0)
-    else:
-        views_30d = sum(int(r.get("views", 0) or 0) for r in window)
-        clones_30d = sum(int(r.get("clones", 0) or 0) for r in window)
+    views_30d, clones_30d = repo_traffic_30d(rows)
 
     stars = int(latest.get("stars", 0) or 0)
     forks = int(latest.get("forks", 0) or 0)
     first = available[0] if available else {}
-    star_delta = stars - int(first.get("stars", stars) or stars) if first else 0
-    fork_delta = forks - int(first.get("forks", forks) or forks) if first else 0
+    star_delta = stars - int(first.get("stars", stars) or 0) if first else 0
+    fork_delta = forks - int(first.get("forks", forks) or 0) if first else 0
 
     star_str = f"{stars} (+{star_delta}/30d)" if star_delta >= 0 else f"{stars} ({star_delta}/30d)"
     fork_str = f"{forks} (+{fork_delta}/30d)" if fork_delta >= 0 else f"{forks} ({fork_delta}/30d)"
@@ -119,14 +75,13 @@ def render_top_repo_block(hist: dict) -> str:
     """Render the top three repositories by combined 30-day views + clones.
 
     The ranking is recalculated every daily run. Ties are resolved by clones,
-    then views, then repository name. Verified traffic baselines are included.
+    then views, then repository name.
     """
-    baseline_data = load_baselines()
     ranked: list[tuple[int, int, int, str]] = []
 
     for repo, rows in hist.get("repos", {}).items():
-        views, clones = repo_traffic_30d(repo, rows, baseline_data)
-        if views == 0 and clones == 0 and not rows:
+        views, clones = repo_traffic_30d(rows)
+        if views == 0 and clones == 0:
             continue
         score = views + clones
         ranked.append((score, clones, views, repo))
@@ -134,11 +89,7 @@ def render_top_repo_block(hist: dict) -> str:
     if not ranked:
         return "<sub>Leaderboard pending — first traffic snapshot still collecting.</sub>"
 
-    # Keep the flagship platform first; rank remaining labs by 30-day traffic.
-    ranked.sort(key=lambda item: (
-        0 if item[3] == "Evidence-Driven-SOC-Platform" else 1,
-        -item[0], -item[1], -item[2], item[3].lower()
-    ))
+    ranked.sort(key=lambda item: (-item[0], -item[1], -item[2], item[3].lower()))
     badges = []
     for rank, (score, clones, views, repo) in enumerate(ranked[:3], start=1):
         metric = f"{views} views · {clones} clones"
@@ -172,11 +123,10 @@ def _render_lab_card(repo: str, meta: dict, rows: list[dict]) -> str:
 
 
 def render_top_drivers_block(hist: dict) -> str:
-    baseline_data = load_baselines()
     ranked = []
     for repo, meta in renderer.FEATURED_REPOS_META.items():
         rows = hist.get("repos", {}).get(repo, [])
-        views, clones = repo_traffic_30d(repo, rows, baseline_data)
+        views, clones = repo_traffic_30d(rows)
         score = views + clones
         ranked.append((score, clones, views, repo, meta))
 
@@ -205,11 +155,10 @@ def render_top_drivers_block(hist: dict) -> str:
 
 
 def render_featured_labs_block(hist: dict) -> str:
-    baseline_data = load_baselines()
     ranked = []
     for repo, meta in renderer.FEATURED_REPOS_META.items():
         rows = hist.get("repos", {}).get(repo, [])
-        views, clones = repo_traffic_30d(repo, rows, baseline_data)
+        views, clones = repo_traffic_30d(rows)
         score = views + clones
         ranked.append((score, clones, views, repo, meta))
 
@@ -234,8 +183,21 @@ def render_featured_labs_block(hist: dict) -> str:
     return "\n".join(lines)
 
 
+_render_aggregate = renderer.render_aggregate_block
+
+
+def render_aggregate_block(hist: dict) -> str:
+    recent = {
+        name: [row for row in calendar_window(rows, 30) if row]
+        for name, rows in hist.get("repos", {}).items()
+    }
+    return _render_aggregate({"repos": recent})
+
+
+renderer.render_aggregate_block = render_aggregate_block
 renderer.render_repo_block = render_repo_block
 renderer.render_top_repo_block = render_top_repo_block
 renderer.render_top_drivers_block = render_top_drivers_block
 renderer.render_featured_labs_block = render_featured_labs_block
-renderer.main()
+if __name__ == "__main__":
+    raise SystemExit(renderer.main())
