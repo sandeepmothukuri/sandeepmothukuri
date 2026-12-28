@@ -26,6 +26,8 @@ jobs:
         run: |
           bash .github/scripts/traffic-digest.sh
           # Pipe the produced digest.md into the run summary (private to admins)
-          cat digest.md >> "$GITHUB_STEP_SUMMARY"
-          echo "" >> "$GITHUB_STEP_SUMMARY"
-          echo "_View the same data anytime at <https://github.com/sandeepmothukuri/sandeepmothukuri/actions/workflows/traffic-digest.yml>._" >> "$GITHUB_STEP_SUMMARY"
+          {
+            cat digest.md
+            echo ""
+            echo "_View the same data anytime at <https://github.com/sandeepmothukuri/sandeepmothukuri/actions/workflows/traffic-digest.yml>._"
+          } >> "$GITHUB_STEP_SUMMARY"
