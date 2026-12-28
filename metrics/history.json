@@ -1127,8 +1127,8 @@
     },
     {
       "date": "2026-12-28",
-      "total": 557,
-      "daily": 2
+      "total": 558,
+      "daily": 3
     }
   ],
   "repos": {
@@ -3165,16 +3165,6 @@
       },
       {
         "date": "2026-12-14",
-        "views": 9,
-        "unique": 5,
-        "clones": 4,
-        "unique_cloners": 4,
-        "stars": 19,
-        "forks": 5,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-15",
         "views": 3,
         "unique": 3,
         "clones": 5,
@@ -3184,7 +3174,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "views": 1,
         "unique": 1,
         "clones": 6,
@@ -3194,7 +3184,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "views": 17,
         "unique": 8,
         "clones": 3,
@@ -3204,7 +3194,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-17",
         "views": 5,
         "unique": 5,
         "clones": 2,
@@ -3214,7 +3204,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-18",
         "views": 6,
         "unique": 6,
         "clones": 3,
@@ -3224,7 +3214,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-20",
+        "date": "2026-12-19",
         "views": 17,
         "unique": 10,
         "clones": 1,
@@ -3234,7 +3224,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-20",
         "views": 10,
         "unique": 9,
         "clones": 6,
@@ -3244,7 +3234,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-21",
         "views": 34,
         "unique": 4,
         "clones": 3,
@@ -3254,7 +3244,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "views": 11,
         "unique": 8,
         "clones": 0,
@@ -3264,7 +3254,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "views": 6,
         "unique": 5,
         "clones": 6,
@@ -3274,7 +3264,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 2,
         "unique": 2,
         "clones": 10,
@@ -3284,7 +3274,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 4,
         "unique": 4,
         "clones": 4,
@@ -3294,11 +3284,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 8,
         "unique": 5,
         "clones": 4,
         "unique_cloners": 3,
+        "stars": 19,
+        "forks": 5,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 7,
+        "unique": 2,
+        "clones": 11,
+        "unique_cloners": 7,
         "stars": 19,
         "forks": 5,
         "release_downloads": 0
@@ -5349,16 +5349,6 @@
         "date": "2026-12-14",
         "views": 1,
         "unique": 1,
-        "clones": 3,
-        "unique_cloners": 2,
-        "stars": 8,
-        "forks": 2,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-15",
-        "views": 1,
-        "unique": 1,
         "clones": 4,
         "unique_cloners": 2,
         "stars": 8,
@@ -5366,7 +5356,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "views": 2,
         "unique": 2,
         "clones": 2,
@@ -5376,7 +5366,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "views": 3,
         "unique": 1,
         "clones": 4,
@@ -5386,7 +5376,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-17",
         "views": 7,
         "unique": 6,
         "clones": 0,
@@ -5396,7 +5386,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-18",
         "views": 13,
         "unique": 7,
         "clones": 3,
@@ -5406,7 +5396,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-20",
+        "date": "2026-12-19",
         "views": 6,
         "unique": 2,
         "clones": 3,
@@ -5416,7 +5406,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-20",
         "views": 3,
         "unique": 3,
         "clones": 2,
@@ -5426,7 +5416,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-21",
         "views": 2,
         "unique": 2,
         "clones": 5,
@@ -5436,7 +5426,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "views": 3,
         "unique": 3,
         "clones": 0,
@@ -5446,7 +5436,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "views": 3,
         "unique": 3,
         "clones": 2,
@@ -5456,7 +5446,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 8,
         "unique": 4,
         "clones": 23,
@@ -5466,7 +5456,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 4,
         "unique": 3,
         "clones": 4,
@@ -5476,11 +5466,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 1,
         "unique": 1,
         "clones": 8,
         "unique_cloners": 7,
+        "stars": 8,
+        "forks": 2,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 1,
+        "unique": 1,
+        "clones": 7,
+        "unique_cloners": 6,
         "stars": 8,
         "forks": 2,
         "release_downloads": 0
@@ -7531,16 +7531,6 @@
         "date": "2026-12-14",
         "views": 1,
         "unique": 1,
-        "clones": 0,
-        "unique_cloners": 0,
-        "stars": 3,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-15",
-        "views": 1,
-        "unique": 1,
         "clones": 2,
         "unique_cloners": 2,
         "stars": 3,
@@ -7548,7 +7538,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "views": 3,
         "unique": 2,
         "clones": 1,
@@ -7558,7 +7548,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "views": 0,
         "unique": 0,
         "clones": 2,
@@ -7568,7 +7558,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-17",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -7578,7 +7568,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-18",
         "views": 1,
         "unique": 1,
         "clones": 1,
@@ -7588,7 +7578,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-20",
+        "date": "2026-12-19",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -7598,7 +7588,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-20",
         "views": 23,
         "unique": 3,
         "clones": 2,
@@ -7608,7 +7598,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-21",
         "views": 3,
         "unique": 3,
         "clones": 2,
@@ -7618,7 +7608,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "views": 1,
         "unique": 1,
         "clones": 1,
@@ -7628,7 +7618,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "views": 2,
         "unique": 2,
         "clones": 5,
@@ -7638,7 +7628,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 0,
         "unique": 0,
         "clones": 18,
@@ -7648,7 +7638,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 1,
         "unique": 1,
         "clones": 2,
@@ -7658,10 +7648,20 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 0,
         "unique": 0,
         "clones": 4,
+        "unique_cloners": 3,
+        "stars": 3,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 3,
+        "unique": 2,
+        "clones": 3,
         "unique_cloners": 3,
         "stars": 3,
         "forks": 0,
@@ -9711,16 +9711,6 @@
       },
       {
         "date": "2026-12-14",
-        "views": 9,
-        "unique": 7,
-        "clones": 0,
-        "unique_cloners": 0,
-        "stars": 7,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-15",
         "views": 5,
         "unique": 4,
         "clones": 1,
@@ -9730,7 +9720,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "views": 6,
         "unique": 4,
         "clones": 3,
@@ -9740,7 +9730,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "views": 6,
         "unique": 3,
         "clones": 2,
@@ -9750,7 +9740,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-17",
         "views": 5,
         "unique": 2,
         "clones": 1,
@@ -9760,7 +9750,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-18",
         "views": 2,
         "unique": 1,
         "clones": 1,
@@ -9770,7 +9760,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-20",
+        "date": "2026-12-19",
         "views": 0,
         "unique": 0,
         "clones": 1,
@@ -9780,7 +9770,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-20",
         "views": 3,
         "unique": 3,
         "clones": 0,
@@ -9790,7 +9780,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-21",
         "views": 2,
         "unique": 2,
         "clones": 3,
@@ -9800,7 +9790,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "views": 1,
         "unique": 1,
         "clones": 1,
@@ -9810,7 +9800,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "views": 3,
         "unique": 3,
         "clones": 9,
@@ -9820,7 +9810,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 1,
         "unique": 1,
         "clones": 7,
@@ -9830,7 +9820,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 1,
         "unique": 1,
         "clones": 4,
@@ -9840,11 +9830,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 1,
         "unique": 1,
         "clones": 7,
         "unique_cloners": 6,
+        "stars": 7,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 2,
+        "unique": 2,
+        "clones": 3,
+        "unique_cloners": 3,
         "stars": 7,
         "forks": 0,
         "release_downloads": 0
@@ -11893,16 +11893,6 @@
       },
       {
         "date": "2026-12-14",
-        "views": 1,
-        "unique": 1,
-        "clones": 4,
-        "unique_cloners": 3,
-        "stars": 5,
-        "forks": 1,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-15",
         "views": 0,
         "unique": 0,
         "clones": 2,
@@ -11912,7 +11902,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -11922,7 +11912,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "views": 1,
         "unique": 1,
         "clones": 3,
@@ -11932,9 +11922,19 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-17",
         "views": 0,
         "unique": 0,
+        "clones": 1,
+        "unique_cloners": 1,
+        "stars": 5,
+        "forks": 1,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-18",
+        "views": 1,
+        "unique": 1,
         "clones": 1,
         "unique_cloners": 1,
         "stars": 5,
@@ -11945,16 +11945,6 @@
         "date": "2026-12-19",
         "views": 1,
         "unique": 1,
-        "clones": 1,
-        "unique_cloners": 1,
-        "stars": 5,
-        "forks": 1,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-20",
-        "views": 1,
-        "unique": 1,
         "clones": 0,
         "unique_cloners": 0,
         "stars": 5,
@@ -11962,7 +11952,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-20",
         "views": 0,
         "unique": 0,
         "clones": 2,
@@ -11972,7 +11962,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-21",
         "views": 2,
         "unique": 1,
         "clones": 3,
@@ -11982,7 +11972,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -11992,7 +11982,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "views": 0,
         "unique": 0,
         "clones": 3,
@@ -12002,7 +11992,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 0,
         "unique": 0,
         "clones": 6,
@@ -12012,7 +12002,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 0,
         "unique": 0,
         "clones": 18,
@@ -12022,11 +12012,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 0,
         "unique": 0,
         "clones": 11,
         "unique_cloners": 10,
+        "stars": 5,
+        "forks": 1,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 5,
+        "unique_cloners": 3,
         "stars": 5,
         "forks": 1,
         "release_downloads": 0
@@ -13447,7 +13447,7 @@
         "date": "2026-12-14",
         "views": 0,
         "unique": 0,
-        "clones": 2,
+        "clones": 3,
         "unique_cloners": 2,
         "stars": 0,
         "forks": 0,
@@ -13458,23 +13458,13 @@
         "views": 0,
         "unique": 0,
         "clones": 3,
-        "unique_cloners": 2,
-        "stars": 0,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-16",
-        "views": 0,
-        "unique": 0,
-        "clones": 3,
         "unique_cloners": 3,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -13484,7 +13474,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-17",
         "views": 1,
         "unique": 1,
         "clones": 1,
@@ -13494,7 +13484,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-18",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -13504,7 +13494,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-20",
+        "date": "2026-12-19",
         "views": 0,
         "unique": 0,
         "clones": 1,
@@ -13514,7 +13504,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-20",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -13524,7 +13514,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-21",
         "views": 0,
         "unique": 0,
         "clones": 18,
@@ -13534,7 +13524,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -13544,7 +13534,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "views": 0,
         "unique": 0,
         "clones": 1,
@@ -13554,7 +13544,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 1,
         "unique": 1,
         "clones": 10,
@@ -13564,7 +13554,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 0,
         "unique": 0,
         "clones": 1,
@@ -13574,11 +13564,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 0,
         "unique": 0,
         "clones": 3,
         "unique_cloners": 2,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 4,
+        "unique_cloners": 4,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -14569,17 +14569,17 @@
         "date": "2026-12-14",
         "views": 1,
         "unique": 1,
-        "clones": 0,
-        "unique_cloners": 0,
+        "clones": 3,
+        "unique_cloners": 2,
         "stars": 1,
         "forks": 0,
         "release_downloads": 0
       },
       {
         "date": "2026-12-15",
-        "views": 1,
-        "unique": 1,
-        "clones": 3,
+        "views": 0,
+        "unique": 0,
+        "clones": 2,
         "unique_cloners": 2,
         "stars": 1,
         "forks": 0,
@@ -14589,8 +14589,8 @@
         "date": "2026-12-16",
         "views": 0,
         "unique": 0,
-        "clones": 2,
-        "unique_cloners": 2,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 1,
         "forks": 0,
         "release_downloads": 0
@@ -14617,16 +14617,6 @@
       },
       {
         "date": "2026-12-19",
-        "views": 0,
-        "unique": 0,
-        "clones": 0,
-        "unique_cloners": 0,
-        "stars": 1,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-20",
         "views": 4,
         "unique": 1,
         "clones": 3,
@@ -14636,7 +14626,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-20",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -14646,11 +14636,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-21",
         "views": 0,
         "unique": 0,
         "clones": 1,
         "unique_cloners": 1,
+        "stars": 1,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-22",
+        "views": 0,
+        "unique": 0,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 1,
         "forks": 0,
         "release_downloads": 0
@@ -14669,16 +14669,6 @@
         "date": "2026-12-24",
         "views": 0,
         "unique": 0,
-        "clones": 0,
-        "unique_cloners": 0,
-        "stars": 1,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-25",
-        "views": 0,
-        "unique": 0,
         "clones": 25,
         "unique_cloners": 7,
         "stars": 1,
@@ -14686,7 +14676,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 0,
         "unique": 0,
         "clones": 1,
@@ -14696,11 +14686,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 10,
         "unique": 1,
         "clones": 8,
         "unique_cloners": 2,
+        "stars": 1,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 1,
+        "unique": 1,
+        "clones": 3,
+        "unique_cloners": 3,
         "stars": 1,
         "forks": 0,
         "release_downloads": 0
@@ -15689,16 +15689,6 @@
       },
       {
         "date": "2026-12-14",
-        "views": 2,
-        "unique": 2,
-        "clones": 2,
-        "unique_cloners": 2,
-        "stars": 1,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-15",
         "views": 0,
         "unique": 0,
         "clones": 1,
@@ -15708,7 +15698,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "views": 1,
         "unique": 1,
         "clones": 0,
@@ -15718,10 +15708,20 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "views": 0,
         "unique": 0,
         "clones": 2,
+        "unique_cloners": 1,
+        "stars": 1,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-17",
+        "views": 0,
+        "unique": 0,
+        "clones": 1,
         "unique_cloners": 1,
         "stars": 1,
         "forks": 0,
@@ -15731,16 +15731,6 @@
         "date": "2026-12-18",
         "views": 0,
         "unique": 0,
-        "clones": 1,
-        "unique_cloners": 1,
-        "stars": 1,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-19",
-        "views": 0,
-        "unique": 0,
         "clones": 0,
         "unique_cloners": 0,
         "stars": 1,
@@ -15748,7 +15738,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-20",
+        "date": "2026-12-19",
         "views": 1,
         "unique": 1,
         "clones": 1,
@@ -15758,7 +15748,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-20",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -15768,7 +15758,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-21",
         "views": 2,
         "unique": 2,
         "clones": 1,
@@ -15778,7 +15768,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "views": 2,
         "unique": 1,
         "clones": 2,
@@ -15788,7 +15778,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "views": 0,
         "unique": 0,
         "clones": 6,
@@ -15798,7 +15788,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 1,
         "unique": 1,
         "clones": 5,
@@ -15808,7 +15798,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 0,
         "unique": 0,
         "clones": 1,
@@ -15818,11 +15808,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 0,
         "unique": 0,
         "clones": 4,
         "unique_cloners": 2,
+        "stars": 1,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 6,
+        "unique_cloners": 5,
         "stars": 1,
         "forks": 0,
         "release_downloads": 0
@@ -16733,16 +16733,6 @@
         "date": "2026-12-14",
         "views": 0,
         "unique": 0,
-        "clones": 3,
-        "unique_cloners": 3,
-        "stars": 0,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-15",
-        "views": 0,
-        "unique": 0,
         "clones": 0,
         "unique_cloners": 0,
         "stars": 0,
@@ -16750,7 +16740,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "views": 0,
         "unique": 0,
         "clones": 2,
@@ -16760,7 +16750,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "views": 3,
         "unique": 1,
         "clones": 1,
@@ -16770,7 +16760,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-17",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -16780,9 +16770,19 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-18",
         "views": 3,
         "unique": 1,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-19",
+        "views": 0,
+        "unique": 0,
         "clones": 0,
         "unique_cloners": 0,
         "stars": 0,
@@ -16801,16 +16801,6 @@
       },
       {
         "date": "2026-12-21",
-        "views": 0,
-        "unique": 0,
-        "clones": 0,
-        "unique_cloners": 0,
-        "stars": 0,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-22",
         "views": 18,
         "unique": 1,
         "clones": 1,
@@ -16820,7 +16810,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "views": 0,
         "unique": 0,
         "clones": 3,
@@ -16830,7 +16820,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "views": 10,
         "unique": 1,
         "clones": 0,
@@ -16840,7 +16830,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 0,
         "unique": 0,
         "clones": 6,
@@ -16850,7 +16840,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 0,
         "unique": 0,
         "clones": 19,
@@ -16860,11 +16850,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 0,
         "unique": 0,
         "clones": 2,
         "unique_cloners": 1,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 4,
+        "unique_cloners": 3,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -17795,8 +17795,8 @@
         "date": "2026-12-16",
         "views": 0,
         "unique": 0,
-        "clones": 1,
-        "unique_cloners": 1,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -17805,8 +17805,8 @@
         "date": "2026-12-17",
         "views": 0,
         "unique": 0,
-        "clones": 0,
-        "unique_cloners": 0,
+        "clones": 1,
+        "unique_cloners": 1,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -17815,8 +17815,8 @@
         "date": "2026-12-18",
         "views": 0,
         "unique": 0,
-        "clones": 1,
-        "unique_cloners": 1,
+        "clones": 2,
+        "unique_cloners": 2,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -17825,8 +17825,8 @@
         "date": "2026-12-19",
         "views": 0,
         "unique": 0,
-        "clones": 2,
-        "unique_cloners": 2,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -17845,16 +17845,6 @@
         "date": "2026-12-21",
         "views": 0,
         "unique": 0,
-        "clones": 0,
-        "unique_cloners": 0,
-        "stars": 0,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-22",
-        "views": 0,
-        "unique": 0,
         "clones": 1,
         "unique_cloners": 1,
         "stars": 0,
@@ -17862,7 +17852,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "views": 0,
         "unique": 0,
         "clones": 2,
@@ -17872,7 +17862,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -17882,7 +17872,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 0,
         "unique": 0,
         "clones": 22,
@@ -17892,7 +17882,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 0,
         "unique": 0,
         "clones": 8,
@@ -17902,11 +17892,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 0,
         "unique": 0,
         "clones": 3,
         "unique_cloners": 2,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 0,
+        "unique": 0,
+        "clones": 7,
+        "unique_cloners": 4,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -18807,8 +18807,8 @@
         "date": "2026-12-13",
         "views": 0,
         "unique": 0,
-        "clones": 0,
-        "unique_cloners": 0,
+        "clones": 1,
+        "unique_cloners": 1,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -18817,8 +18817,8 @@
         "date": "2026-12-14",
         "views": 0,
         "unique": 0,
-        "clones": 1,
-        "unique_cloners": 1,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -19921,16 +19921,6 @@
       },
       {
         "date": "2026-12-14",
-        "views": 2,
-        "unique": 2,
-        "clones": 0,
-        "unique_cloners": 0,
-        "stars": 7,
-        "forks": 2,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-15",
         "views": 0,
         "unique": 0,
         "clones": 4,
@@ -19940,7 +19930,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "views": 1,
         "unique": 1,
         "clones": 4,
@@ -19950,11 +19940,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "views": 0,
         "unique": 0,
         "clones": 2,
         "unique_cloners": 2,
+        "stars": 7,
+        "forks": 2,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-17",
+        "views": 0,
+        "unique": 0,
+        "clones": 1,
+        "unique_cloners": 1,
         "stars": 7,
         "forks": 2,
         "release_downloads": 0
@@ -19963,8 +19963,8 @@
         "date": "2026-12-18",
         "views": 0,
         "unique": 0,
-        "clones": 1,
-        "unique_cloners": 1,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 7,
         "forks": 2,
         "release_downloads": 0
@@ -19973,16 +19973,6 @@
         "date": "2026-12-19",
         "views": 0,
         "unique": 0,
-        "clones": 0,
-        "unique_cloners": 0,
-        "stars": 7,
-        "forks": 2,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-20",
-        "views": 0,
-        "unique": 0,
         "clones": 1,
         "unique_cloners": 1,
         "stars": 7,
@@ -19990,7 +19980,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-20",
         "views": 1,
         "unique": 1,
         "clones": 1,
@@ -20000,7 +19990,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-21",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -20010,7 +20000,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "views": 1,
         "unique": 1,
         "clones": 2,
@@ -20020,7 +20010,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "views": 1,
         "unique": 1,
         "clones": 1,
@@ -20030,7 +20020,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 0,
         "unique": 0,
         "clones": 20,
@@ -20040,7 +20030,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 2,
         "unique": 2,
         "clones": 2,
@@ -20050,11 +20040,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 1,
         "unique": 1,
         "clones": 8,
         "unique_cloners": 6,
+        "stars": 7,
+        "forks": 2,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 3,
+        "unique": 3,
+        "clones": 3,
+        "unique_cloners": 3,
         "stars": 7,
         "forks": 2,
         "release_downloads": 0
@@ -20963,16 +20963,6 @@
       },
       {
         "date": "2026-12-14",
-        "views": 2,
-        "unique": 2,
-        "clones": 1,
-        "unique_cloners": 1,
-        "stars": 0,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-15",
         "views": 0,
         "unique": 0,
         "clones": 3,
@@ -20982,7 +20972,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "views": 1,
         "unique": 1,
         "clones": 2,
@@ -20992,11 +20982,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "views": 0,
         "unique": 0,
         "clones": 0,
         "unique_cloners": 0,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-17",
+        "views": 1,
+        "unique": 1,
+        "clones": 1,
+        "unique_cloners": 1,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -21015,16 +21015,16 @@
         "date": "2026-12-19",
         "views": 1,
         "unique": 1,
-        "clones": 1,
-        "unique_cloners": 1,
+        "clones": 0,
+        "unique_cloners": 0,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
       },
       {
         "date": "2026-12-20",
-        "views": 1,
-        "unique": 1,
+        "views": 0,
+        "unique": 0,
         "clones": 0,
         "unique_cloners": 0,
         "stars": 0,
@@ -21045,8 +21045,8 @@
         "date": "2026-12-22",
         "views": 0,
         "unique": 0,
-        "clones": 0,
-        "unique_cloners": 0,
+        "clones": 3,
+        "unique_cloners": 3,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -21056,23 +21056,13 @@
         "views": 0,
         "unique": 0,
         "clones": 3,
-        "unique_cloners": 3,
-        "stars": 0,
-        "forks": 0,
-        "release_downloads": 0
-      },
-      {
-        "date": "2026-12-24",
-        "views": 0,
-        "unique": 0,
-        "clones": 3,
         "unique_cloners": 2,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "views": 2,
         "unique": 2,
         "clones": 17,
@@ -21082,7 +21072,7 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-25",
         "views": 0,
         "unique": 0,
         "clones": 0,
@@ -21092,11 +21082,21 @@
         "release_downloads": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2026-12-26",
         "views": 0,
         "unique": 0,
         "clones": 3,
         "unique_cloners": 2,
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2026-12-27",
+        "views": 2,
+        "unique": 2,
+        "clones": 3,
+        "unique_cloners": 3,
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
