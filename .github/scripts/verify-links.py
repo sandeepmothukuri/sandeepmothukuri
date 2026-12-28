@@ -7,7 +7,6 @@ Ensures zero dead links (404, 410, DNS resolution failures) in the production pr
 from __future__ import annotations
 
 import concurrent.futures
-import io
 import re
 import sys
 import time
@@ -16,8 +15,8 @@ import urllib.request
 from pathlib import Path
 
 # Ensure UTF-8 output across Windows and CI runners
-if hasattr(sys.stdout, "buffer"):
-    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
+if __name__ == "__main__" and hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 README = Path(__file__).resolve().parents[2] / "README.md"
 TIMEOUT = 10
