@@ -574,15 +574,15 @@ Auto-refreshed daily by GitHub Actions. CVE feed from NIST NVD; threat headlines
 
 | CVE ID | Affected Vendor & Product | Date Added | ATT&CK Tactic & Technique | Ransomware Use |
 |:---|:---|:---:|:---|:---:|
-| [`CVE-2026-156442`](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) | **Quantum** CatDV | `2026-12-23` | `T1190` Exploit Public-Facing Application | Monitored |
-| [`CVE-2026-156441`](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) | **Quantum** CatDV | `2026-12-23` | `T1190` Exploit Public-Facing Application | Monitored |
-| [`CVE-2026-125615`](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | **Six Apart** Movable Type | `2026-12-23` | `T1190` Exploit Public-Facing Application | Monitored |
+| [`CVE-2026-152654`](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | **SonicWall** SMA1000 Appliances | `2026-12-28` | `T1556` Modify Authentication Process | Monitored |
+| [`CVE-2026-139968`](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | **Six Apart** Movable Type | `2026-12-28` | `T1556` Modify Authentication Process | Monitored |
+| [`CVE-2026-155261`](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | **Rocket Software** Rocket Terminal Emulator | `2026-12-28` | `T1556` Modify Authentication Process | Monitored |
 
-> **⚠️ Primary Threat Focus ([`CVE-2026-156442`](https://nvd.nist.gov/vuln/detail/CVE-2026-156442))**: **Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability** — Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.
+> **⚠️ Primary Threat Focus ([`CVE-2026-152654`](https://nvd.nist.gov/vuln/detail/CVE-2026-152654))**: **SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability** — SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.
 > 
 > 🎯 **SOC Action Required**: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
 
-_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-27 16:46 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
+_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-28 20:36 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
 <!-- CVE-OF-THE-WEEK-END -->
 
 <!-- THREAT-HUNT-SPOTLIGHT START -->
