@@ -1137,8 +1137,8 @@
     },
     {
       "date": "2026-12-30",
-      "total": 563,
-      "daily": 1
+      "total": 564,
+      "daily": 2
     }
   ],
   "repos": {
@@ -3327,7 +3327,11 @@
         "date": "2026-12-29",
         "stars": 20,
         "forks": 5,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 25,
+        "unique": 6,
+        "clones": 14,
+        "unique_cloners": 14
       },
       {
         "date": "2026-12-30",
@@ -5521,7 +5525,11 @@
         "date": "2026-12-29",
         "stars": 8,
         "forks": 2,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 119,
+        "unique": 6,
+        "clones": 112,
+        "unique_cloners": 16
       },
       {
         "date": "2026-12-30",
@@ -7715,7 +7723,11 @@
         "date": "2026-12-29",
         "stars": 3,
         "forks": 0,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 9,
+        "unique": 2,
+        "clones": 2,
+        "unique_cloners": 2
       },
       {
         "date": "2026-12-30",
@@ -9909,7 +9921,11 @@
         "date": "2026-12-29",
         "stars": 7,
         "forks": 0,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 8,
+        "unique": 4,
+        "clones": 7,
+        "unique_cloners": 6
       },
       {
         "date": "2026-12-30",
@@ -12103,7 +12119,11 @@
         "date": "2026-12-29",
         "stars": 5,
         "forks": 1,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 9,
+        "unique": 2,
+        "clones": 18,
+        "unique_cloners": 11
       },
       {
         "date": "2026-12-30",
@@ -13667,7 +13687,11 @@
         "date": "2026-12-29",
         "stars": 0,
         "forks": 0,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 163,
+        "unique": 2,
+        "clones": 135,
+        "unique_cloners": 19
       },
       {
         "date": "2026-12-30",
@@ -14801,7 +14825,11 @@
         "date": "2026-12-29",
         "stars": 1,
         "forks": 0,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 7,
+        "unique": 1,
+        "clones": 17,
+        "unique_cloners": 9
       },
       {
         "date": "2026-12-30",
@@ -15935,7 +15963,11 @@
         "date": "2026-12-29",
         "stars": 1,
         "forks": 0,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 36,
+        "unique": 2,
+        "clones": 1,
+        "unique_cloners": 1
       },
       {
         "date": "2026-12-30",
@@ -16989,7 +17021,11 @@
         "date": "2026-12-29",
         "stars": 0,
         "forks": 0,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 7,
+        "unique": 2,
+        "clones": 7,
+        "unique_cloners": 4
       },
       {
         "date": "2026-12-30",
@@ -18043,7 +18079,11 @@
         "date": "2026-12-29",
         "stars": 0,
         "forks": 0,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 6,
+        "unique": 1,
+        "clones": 4,
+        "unique_cloners": 4
       },
       {
         "date": "2026-12-30",
@@ -19097,7 +19137,11 @@
         "date": "2026-12-29",
         "stars": 0,
         "forks": 0,
-        "release_downloads": 1
+        "release_downloads": 1,
+        "views": 10,
+        "unique": 2,
+        "clones": 5,
+        "unique_cloners": 3
       },
       {
         "date": "2026-12-30",
@@ -20215,7 +20259,11 @@
         "date": "2026-12-29",
         "stars": 7,
         "forks": 2,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 12,
+        "unique": 3,
+        "clones": 10,
+        "unique_cloners": 7
       },
       {
         "date": "2026-12-30",
@@ -21269,7 +21317,11 @@
         "date": "2026-12-29",
         "stars": 0,
         "forks": 0,
-        "release_downloads": 0
+        "release_downloads": 0,
+        "views": 30,
+        "unique": 1,
+        "clones": 32,
+        "unique_cloners": 16
       },
       {
         "date": "2026-12-30",
