@@ -574,15 +574,15 @@ Auto-refreshed daily by GitHub Actions. CVE feed from NIST NVD; threat headlines
 
 | CVE ID | Affected Vendor & Product | Date Added | ATT&CK Tactic & Technique | Ransomware Use |
 |:---|:---|:---:|:---|:---:|
-| [`CVE-2026-152654`](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | **SonicWall** SMA1000 Appliances | `2026-12-28` | `T1556` Modify Authentication Process | Monitored |
-| [`CVE-2026-139968`](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | **Six Apart** Movable Type | `2026-12-28` | `T1556` Modify Authentication Process | Monitored |
-| [`CVE-2026-155261`](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | **Rocket Software** Rocket Terminal Emulator | `2026-12-28` | `T1556` Modify Authentication Process | Monitored |
+| [`CVE-2026-107105`](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) | **Trellix** Trellix HX Console | `2026-12-30` | `T1556` Modify Authentication Process | Monitored |
+| [`CVE-2026-149566`](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) | **Broadcom** VMware vCenter | `2026-12-30` | `T1190` Exploit Public-Facing Application | Monitored |
+| [`CVE-2026-13403`](https://nvd.nist.gov/vuln/detail/CVE-2026-13403) | **Trellix** Trellix HX Console | `2026-12-30` | `T1190` Exploit Public-Facing Application | Monitored |
 
-> **⚠️ Primary Threat Focus ([`CVE-2026-152654`](https://nvd.nist.gov/vuln/detail/CVE-2026-152654))**: **SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability** — SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.
+> **⚠️ Primary Threat Focus ([`CVE-2026-107105`](https://nvd.nist.gov/vuln/detail/CVE-2026-107105))**: **Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability** — Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.
 > 
 > 🎯 **SOC Action Required**: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
 
-_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-29 17:42 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
+_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-30 17:26 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
 <!-- CVE-OF-THE-WEEK-END -->
 
 <!-- THREAT-HUNT-SPOTLIGHT START -->
