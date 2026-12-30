@@ -24,7 +24,7 @@
 </p>
 <p align="center">
   <!-- STATUS START -->
-  <img src="https://img.shields.io/badge/Status-%F0%9F%9F%A2%20On--shift%20%C2%B7%20India%2017%3A55%20IST-3fb950?style=flat-square&labelColor=132f4c" alt="Status: 🟢 On-shift · India 17:55 IST">
+  <img src="https://img.shields.io/badge/Status-%F0%9F%8C%99%20Off--shift%20%C2%B7%20India%2002%3A28%20IST-a371f7?style=flat-square&labelColor=132f4c" alt="Status: 🌙 Off-shift · India 02:28 IST">
   <img src="https://img.shields.io/badge/This%20week-On--call%20%28escalations%20welcome%29-36d1dc?style=flat-square&labelColor=132f4c" alt="This week: On-call (escalations welcome)">
 <!-- STATUS END -->
 </p>
@@ -47,13 +47,13 @@
   <img src="https://img.shields.io/badge/Commits-1%2C178%20this%20year-3fb950?style=flat-square&labelColor=132f4c" alt="Commits: 1,178 this year">  <img src="https://img.shields.io/badge/Streak-2%20days-ff8c42?style=flat-square&labelColor=132f4c" alt="Streak: 2 days">
 <!-- DAYS-COUNTER END -->
   <!-- PROFILE-VIEWS START -->
-  <img src="https://img.shields.io/badge/Profile%20views-564-3fb950?style=flat-square&labelColor=132f4c" alt="Profile views: 564">
-  <img src="https://img.shields.io/badge/Last%2030%20days-73-36d1dc?style=flat-square&labelColor=132f4c" alt="Last 30 days: 73">
-  <img src="https://img.shields.io/badge/Today-2-ffcf5a?style=flat-square&labelColor=132f4c" alt="Today: 2">
+  <img src="https://img.shields.io/badge/Profile%20views-565-3fb950?style=flat-square&labelColor=132f4c" alt="Profile views: 565">
+  <img src="https://img.shields.io/badge/Last%2030%20days-74-36d1dc?style=flat-square&labelColor=132f4c" alt="Last 30 days: 74">
+  <img src="https://img.shields.io/badge/Today-3-ffcf5a?style=flat-square&labelColor=132f4c" alt="Today: 3">
 <!-- PROFILE-VIEWS END -->
   <br/>
 <!-- LAB-AGGREGATE START -->
-  <img src="https://img.shields.io/badge/Total%20lab%20clones-2%2C222%20/%2030d-36d1dc?style=flat-square&labelColor=132f4c" alt="Total lab clones: 2,222 / 30d">  <img src="https://img.shields.io/badge/Total%20lab%20views-1%2C148%20/%2030d-3fb950?style=flat-square&labelColor=132f4c" alt="Total lab views: 1,148 / 30d">  <img src="https://img.shields.io/badge/Total%20stars-52-ffcf5a?style=flat-square&labelColor=132f4c" alt="Total stars: 52">  <img src="https://img.shields.io/badge/Total%20forks-10-a371f7?style=flat-square&labelColor=132f4c" alt="Total forks: 10">  <img src="https://img.shields.io/badge/Labs%20tracked-13-ff8c42?style=flat-square&labelColor=132f4c" alt="Labs tracked: 13">
+  <img src="https://img.shields.io/badge/Total%20lab%20clones-2%2C222%20/%2030d-36d1dc?style=flat-square&labelColor=132f4c" alt="Total lab clones: 2,222 / 30d">  <img src="https://img.shields.io/badge/Total%20lab%20views-1%2C148%20/%2030d-3fb950?style=flat-square&labelColor=132f4c" alt="Total lab views: 1,148 / 30d">  <img src="https://img.shields.io/badge/Total%20stars-53-ffcf5a?style=flat-square&labelColor=132f4c" alt="Total stars: 53">  <img src="https://img.shields.io/badge/Total%20forks-10-a371f7?style=flat-square&labelColor=132f4c" alt="Total forks: 10">  <img src="https://img.shields.io/badge/Labs%20tracked-13-ff8c42?style=flat-square&labelColor=132f4c" alt="Labs tracked: 13">
 <!-- LAB-AGGREGATE END -->
 </p>
 
@@ -66,7 +66,7 @@
 
 <p align="center">
 <!-- GREETING START -->
-<sub><b>👋 Good afternoon!</b> &nbsp;·&nbsp; <img src="https://api.visitorbadge.io/api/visitors?path=sandeepmothukuri&label=Visitors%20today&countColor=%2336d1dc&labelColor=%23132f4c&style=flat-square" alt="Visitors today"></sub>
+<sub><b>👋 Good evening!</b> &nbsp;·&nbsp; <img src="https://api.visitorbadge.io/api/visitors?path=sandeepmothukuri&label=Visitors%20today&countColor=%2336d1dc&labelColor=%23132f4c&style=flat-square" alt="Visitors today"></sub>
 <!-- GREETING END -->
 </p>
 
@@ -237,7 +237,7 @@ AI-augmented SOC lab for LLM-assisted alert triage, automated investigation, and
 
 Enterprise detection engineering lab covering SIEM, ElastAlert 2, Sigma, MITRE ATT&CK, and adversary emulation.
 <!-- REPO-METRICS:Enterprise-Detection-Engineering-SOC-Lab START -->
-<sub><img src="https://img.shields.io/badge/%F0%9F%91%81%20views-0%20today%20%C2%B7%20262%20/%20last%2030d-3fb950?style=flat-square&labelColor=132f4c" alt="👁 views: 0 today · 262 / last 30d"> <img src="https://img.shields.io/badge/%F0%9F%93%A5%20clones-0%20today%20%C2%B7%20234%20/%20last%2030d-36d1dc?style=flat-square&labelColor=132f4c" alt="📥 clones: 0 today · 234 / last 30d"> <img src="https://img.shields.io/badge/%E2%AD%90%20stars-20%20%28%2B2/30d%29-ffcf5a?style=flat-square&labelColor=132f4c" alt="⭐ stars: 20 (+2/30d)"> <img src="https://img.shields.io/badge/%F0%9F%8D%B4%20forks-5%20%28%2B0/30d%29-a371f7?style=flat-square&labelColor=132f4c" alt="🍴 forks: 5 (+0/30d)"></sub>
+<sub><img src="https://img.shields.io/badge/%F0%9F%91%81%20views-0%20today%20%C2%B7%20262%20/%20last%2030d-3fb950?style=flat-square&labelColor=132f4c" alt="👁 views: 0 today · 262 / last 30d"> <img src="https://img.shields.io/badge/%F0%9F%93%A5%20clones-0%20today%20%C2%B7%20234%20/%20last%2030d-36d1dc?style=flat-square&labelColor=132f4c" alt="📥 clones: 0 today · 234 / last 30d"> <img src="https://img.shields.io/badge/%E2%AD%90%20stars-21%20%28%2B3/30d%29-ffcf5a?style=flat-square&labelColor=132f4c" alt="⭐ stars: 21 (+3/30d)"> <img src="https://img.shields.io/badge/%F0%9F%8D%B4%20forks-5%20%28%2B0/30d%29-a371f7?style=flat-square&labelColor=132f4c" alt="🍴 forks: 5 (+0/30d)"></sub>
 <!-- REPO-METRICS:Enterprise-Detection-Engineering-SOC-Lab END -->
 
 </td>
