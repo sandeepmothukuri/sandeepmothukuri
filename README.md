@@ -574,15 +574,15 @@ Auto-refreshed daily by GitHub Actions. CVE feed from NIST NVD; threat headlines
 
 | CVE ID | Affected Vendor & Product | Date Added | ATT&CK Tactic & Technique | Ransomware Use |
 |:---|:---|:---:|:---|:---:|
+| [`CVE-2026-160777`](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) | **Halo Service Solutions** HaloPSA | `2026-12-31` | `T1556` Modify Authentication Process | Monitored |
 | [`CVE-2026-107105`](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) | **Trellix** Trellix HX Console | `2026-12-30` | `T1556` Modify Authentication Process | Monitored |
 | [`CVE-2026-149566`](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) | **Broadcom** VMware vCenter | `2026-12-30` | `T1190` Exploit Public-Facing Application | Monitored |
-| [`CVE-2026-13403`](https://nvd.nist.gov/vuln/detail/CVE-2026-13403) | **Trellix** Trellix HX Console | `2026-12-30` | `T1190` Exploit Public-Facing Application | Monitored |
 
-> **⚠️ Primary Threat Focus ([`CVE-2026-107105`](https://nvd.nist.gov/vuln/detail/CVE-2026-107105))**: **Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability** — Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.
+> **⚠️ Primary Threat Focus ([`CVE-2026-160777`](https://nvd.nist.gov/vuln/detail/CVE-2026-160777))**: **Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability** — Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.
 > 
 > 🎯 **SOC Action Required**: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
 
-_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-30 17:26 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
+_Source: [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). Last check: 2026-12-31 17:42 UTC. Auto-refreshed daily by [`cve-of-the-week.yml`](.github/workflows/cve-of-the-week.yml)._
 <!-- CVE-OF-THE-WEEK-END -->
 
 <!-- THREAT-HUNT-SPOTLIGHT START -->
