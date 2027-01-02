@@ -1149,6 +1149,11 @@
       "date": "2027-01-01",
       "total": 571,
       "daily": 3
+    },
+    {
+      "date": "2027-01-02",
+      "total": 572,
+      "daily": 1
     }
   ],
   "repos": {
@@ -3365,6 +3370,12 @@
       },
       {
         "date": "2027-01-01",
+        "stars": 21,
+        "forks": 5,
+        "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
         "stars": 21,
         "forks": 5,
         "release_downloads": 0
@@ -5586,6 +5597,12 @@
         "stars": 8,
         "forks": 3,
         "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
+        "stars": 8,
+        "forks": 3,
+        "release_downloads": 0
       }
     ],
     "SOC-Detection-and-Threat-Hunting-Lab": [
@@ -7801,6 +7818,12 @@
       },
       {
         "date": "2027-01-01",
+        "stars": 3,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
         "stars": 3,
         "forks": 0,
         "release_downloads": 0
@@ -10022,6 +10045,12 @@
         "stars": 7,
         "forks": 0,
         "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
+        "stars": 7,
+        "forks": 0,
+        "release_downloads": 0
       }
     ],
     "Autonomous-SOC-Lab": [
@@ -12240,6 +12269,12 @@
         "stars": 5,
         "forks": 1,
         "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
+        "stars": 5,
+        "forks": 1,
+        "release_downloads": 0
       }
     ],
     "PromptSentinel": [
@@ -13828,6 +13863,12 @@
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
       }
     ],
     "PromptShield": [
@@ -14983,6 +15024,12 @@
       },
       {
         "date": "2027-01-01",
+        "stars": 1,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
         "stars": 1,
         "forks": 0,
         "release_downloads": 0
@@ -16144,6 +16191,12 @@
         "stars": 1,
         "forks": 0,
         "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
+        "stars": 1,
+        "forks": 0,
+        "release_downloads": 0
       }
     ],
     "AI-SOC-Decision-Engine": [
@@ -17219,6 +17272,12 @@
       },
       {
         "date": "2027-01-01",
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
@@ -18300,6 +18359,12 @@
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
       }
     ],
     "awesome-lists": [
@@ -19375,6 +19440,12 @@
       },
       {
         "date": "2027-01-01",
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 1
+      },
+      {
+        "date": "2027-01-02",
         "stars": 0,
         "forks": 0,
         "release_downloads": 1
@@ -20520,6 +20591,12 @@
         "stars": 7,
         "forks": 2,
         "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
+        "stars": 7,
+        "forks": 2,
+        "release_downloads": 0
       }
     ],
     "SOC-CyberDeck": [
@@ -21595,6 +21672,12 @@
       },
       {
         "date": "2027-01-01",
+        "stars": 0,
+        "forks": 0,
+        "release_downloads": 0
+      },
+      {
+        "date": "2027-01-02",
         "stars": 0,
         "forks": 0,
         "release_downloads": 0
